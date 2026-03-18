@@ -6,7 +6,7 @@ using UnityEngine.Networking;
 public class LLMClient : MonoBehaviour
 {
     [Header("OpenRouter Settings")]
-    public string apiKey = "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";
+    public string apiKey = "";
     private string endpoint = "https://openrouter.ai/api/v1/chat/completions";
 
     [Header("UI References")]
